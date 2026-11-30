@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+chroma_db/
+generated_blueprints/
+.env
+*.local.*
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+Atlassian API Key.txt
+Atlassian API Key.txt
