@@ -1,6 +1,8 @@
 # RAG-Powered Architecture Blueprint Generator & Reviewer
 
-Generates 10-section Architecture Blueprints (ABP) from reference blueprints in ChromaDB using local Ollama models and live Jira Cloud requirements.
+> **Full Setup & Runbook:** See [SETUP.md](SETUP.md) for step-by-step local Ollama, ChromaDB, Jira Cloud (`cmd.exe`) environment setup, and execution instructions.
+
+Generates 10-section Architecture Blueprints (ABP) from reference blueprints in ChromaDB using local Ollama models (`nomic-embed-text`, `qwen2.5:3b`) and live Jira Cloud requirements.
 
 ## Required Environment Variables (cmd.exe)
 
